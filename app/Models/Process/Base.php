@@ -568,7 +568,7 @@ abstract class Base
                         $parameters
                     );
 
-                    $type->run($output, $serverName, $preCommand, [], [], [], $isQuiet);
+                    $type->execute($output, $serverName, $preCommand, $isQuiet);
                 }
 
                 unset($parameters[$preCommandParameter]);
@@ -611,7 +611,7 @@ abstract class Base
                 $parameters
             );
 
-            $type->run($output, $serverName, $postCommand, [], [], [], $isQuiet);
+            $type->execute($output, $serverName, $postCommand, $isQuiet);
         }
 
         return $scriptOutput;
