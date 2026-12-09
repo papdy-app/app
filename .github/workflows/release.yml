@@ -17,7 +17,7 @@ on:
           - major
         default: patch
       message:
-        description: Commit message and release title (default: subject of the last commit)
+        description: "Commit message and release title (default: subject of the last commit)"
         type: string
         required: false
 
